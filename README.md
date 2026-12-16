@@ -1,4 +1,4 @@
-## Hello, I'm Udhayakumar M B
+## Hello, I'm Udhay
 
 ### About Me
 
